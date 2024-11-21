@@ -49,5 +49,10 @@ The S-T segment reflects the plateau in the myocardial action potential.  This i
 The T wave represents ventricular repolarization immediately before ventricular relaxation, or ventricular diastole. 
 The cycle repeats itself with every heartbeat.
 
+The same was generated using mathematical formulae of Numpy library, The most common Trigonometric Function Sine was used to generate Waveforms.
+and the Generate ECG signal function was called 
+
+![image](https://github.com/user-attachments/assets/65728b9f-f715-4bad-b4e6-a4457458fa6b)
+
 
 

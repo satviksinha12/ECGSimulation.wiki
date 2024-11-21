@@ -15,7 +15,7 @@ The initial plan was to capture real heart beat using sensors and Arduino and ha
 
 This is where Numpy came to use
 
-Having been through ECG myself when I ran into some health issues. I looked back at my old records to see how the patter of ECG should be, Once that challenge was clear and planning was done we setted out to code in Visual Studio Code
+Having been through ECG myself when I ran into some health issues. I looked back at my old records to see how the pattern of ECG should be, Once that challenge was clear and planning was done we setted out to code in Visual Studio Code
 ![image](https://github.com/user-attachments/assets/edfb1e3b-00ee-4b40-b2b8-4a6449e1bf91)
 
 We started off by Importing all the libraries that would be needed to Simulate ECG and carry out predictions on the graph in real time accordingly. A list of these libraries include

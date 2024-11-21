@@ -39,3 +39,15 @@ In  ECG simulation there are 5 points in waveform, P Q R S T
 
 ![](https://glneurotech.com/FAQ/ecg_ekg_clip_image001.gif)
 
+The P-Q segment represents the time the signals travel from the SA node to the AV node.  
+The QRS complex marks the firing of the AV node and represents ventricular depolarization: 
+Q wave corresponds to depolarization of the interventricular septum. 
+R wave is produced by depolarization of the main mass of the ventricles. 
+S wave represents the last phase of ventricular depolarization at the base of the heart.
+Atrial repolarization also occurs during this time but the signal is obscured by the large QRS complex.
+The S-T segment reflects the plateau in the myocardial action potential.  This is when the ventricles contract and pump blood. 
+The T wave represents ventricular repolarization immediately before ventricular relaxation, or ventricular diastole. 
+The cycle repeats itself with every heartbeat.
+
+
+

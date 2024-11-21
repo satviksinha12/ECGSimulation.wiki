@@ -23,7 +23,7 @@ We started off by Importing all the libraries that would be needed to Simulate E
 1-) Numpy-For Generating and simulating ECG signals.
 2-) TensorFlow- For carrying out predictions
 3-) Keras and it's Sequential model and dense,LSTM and Dropout layers (bundeled with tensorflow) 
-4-) Adam optimiser(Included with TensorFlow)
+4-) Adam optimiser(Included with keras in TensorFlow)
 
 The first step was to declare simulation parameters , that was heartbeat, Simulation time in seconds and sampling frequency
 ![image](https://github.com/user-attachments/assets/43cc2347-6464-4308-968d-31888a670972)

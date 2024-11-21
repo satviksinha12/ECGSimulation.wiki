@@ -17,3 +17,14 @@ This is where Numpy came to use
 
 Having been through ECG myself when I ran into some health issues. I looked back at my old records to see how the patter of ECG should be, Once that challenge was clear and planning was done we setted out to code in Visual Studio Code
 ![image](https://github.com/user-attachments/assets/edfb1e3b-00ee-4b40-b2b8-4a6449e1bf91)
+
+We started off by Importing all the libraries that would be needed to Simulate ECG and carry out predictions on the graph in real time accordingly. A list of these libraries include
+
+1-) Numpy-For Generating and simulating ECG signals.
+2-) TensorFlow- For carrying out predictions
+3-) Keras and it's Sequential model and dense,LSTM and Dropout layers (bundeled with tensorflow) 
+4-) Adam optimiser(Included with TensorFlow)
+
+The first step was to declare simulation parameters , that was heartbeat, Simulation time in seconds and sampling frequency
+![image](https://github.com/user-attachments/assets/43cc2347-6464-4308-968d-31888a670972)
+

@@ -2,7 +2,7 @@ Welcome to the ECGSimulation wiki!
 
 This project was built as a part of College assignment and is meant for research purposes only. Not to be used in any sort of real life medical diagnosis prediction.
 
-# Ore view into what this project is all About
+# Oreview into what this project is all About
 
 Over decades ECG has been used to measure Electrical activity of Heart to diagnose Possible Heart attack or any irregular Heart beating. 
 The aim of this project was to simulate The electrical activity and measure an irregularities in the wave form to predict possible issues on spot

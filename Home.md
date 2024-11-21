@@ -28,3 +28,14 @@ We started off by Importing all the libraries that would be needed to Simulate E
 The first step was to declare simulation parameters , that was heartbeat, Simulation time in seconds and sampling frequency
 ![image](https://github.com/user-attachments/assets/43cc2347-6464-4308-968d-31888a670972)
 
+The third step was to Generate a heartbeat 
+For this there was a need to find a  BPM that can be used to generate a Waveforms on which TensorFlow can predict normal and abnormal electrical signals of heart 
+
+For this 60 BPM was taken in account. When human body is at rest , the heartbeats can go down all the way to 60 BPM.When human body is in active state 60 BPM can mean bradycardia ,However in athletes it is normal for BPM's to touch low to 60
+
+![image](https://github.com/user-attachments/assets/d3d7dcff-fa4f-4f25-8e8a-26323004a019)
+ 
+In  ECG simulation there are 5 points in waveform, P Q R S T
+
+![](https://glneurotech.com/FAQ/ecg_ekg_clip_image001.gif)
+

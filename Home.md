@@ -54,5 +54,6 @@ and the Generate ECG signal function was called
 
 ![image](https://github.com/user-attachments/assets/65728b9f-f715-4bad-b4e6-a4457458fa6b)
 
+To make graph look more realistic we added some noise to our waveforms
 
 
